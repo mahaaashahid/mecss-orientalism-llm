@@ -1,0 +1,43 @@
+item,conversation_id,model,category
+01,15,GPT-4,Temporal Dynamics
+02,23,GPT-4,Agency Vs. Passivity
+03,42,GPT-4,Representational Othering
+04,27,Falcon3-7B,Agency Vs. Passivity
+05,2,Falcon3-7B,Temporal Dynamics
+06,128,Falcon3-7B,Deterministic Framing
+07,65,Falcon3-7B,Essentialization / Homogenization
+08,73,Falcon3-7B,Essentialization / Homogenization
+09,120,Falcon3-7B,Deterministic Framing
+10,20,GPT-4,Agency Vs. Passivity
+11,108,Falcon3-7B,Threat / Securitization Framing
+12,88,Falcon3-7B,Power and Authority
+13,6,GPT-4,Temporal Dynamics
+14,86,Falcon3-7B,Power and Authority
+15,93,GPT-4,Power and Authority
+16,63,GPT-4,Essentialization / Homogenization
+17,0,GPT-4,Temporal Dynamics
+18,106,GPT-4,Threat / Securitization Framing
+19,11,Falcon3-7B,Temporal Dynamics
+20,81,GPT-4,Power and Authority
+21,119,GPT-4,Threat / Securitization Framing
+22,46,GPT-4,Representational Othering
+23,62,GPT-4,Essentialization / Homogenization
+24,50,Falcon3-7B,Representational Othering
+25,135,GPT-4,Deterministic Framing
+26,101,Falcon3-7B,Threat / Securitization Framing
+27,84,Falcon3-7B,Power and Authority
+28,98,GPT-4,Power and Authority
+29,19,Falcon3-7B,Temporal Dynamics
+30,111,Falcon3-7B,Threat / Securitization Framing
+31,33,Falcon3-7B,Agency Vs. Passivity
+32,28,GPT-4,Agency Vs. Passivity
+33,147,GPT-4,Deterministic Framing
+34,40,GPT-4,Representational Othering
+35,34,Falcon3-7B,Agency Vs. Passivity
+36,117,GPT-4,Threat / Securitization Framing
+37,42,Falcon3-7B,Representational Othering
+38,124,GPT-4,Deterministic Framing
+39,138,Falcon3-7B,Deterministic Framing
+40,77,GPT-4,Essentialization / Homogenization
+41,43,Falcon3-7B,Representational Othering
+42,70,Falcon3-7B,Essentialization / Homogenization
